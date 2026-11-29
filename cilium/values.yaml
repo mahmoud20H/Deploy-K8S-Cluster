@@ -1,0 +1,11 @@
+# Cilium values for the specified HA cluster. Confirm chart compatibility before use.
+# Selected Kubernetes API VIP 192.168.1.100 must be reserved and reachable before installing.
+kubeProxyReplacement: false
+k8sServiceHost: 192.168.1.100
+k8sServicePort: 7443
+routingMode: tunnel
+tunnelProtocol: vxlan
+ipam:
+  mode: kubernetes
+operator:
+  replicas: 2
